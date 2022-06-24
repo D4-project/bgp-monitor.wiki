@@ -1,6 +1,0 @@
-* [Home](https://github.com/D4-project/bgp-monitor/wiki/Home)
-* [What is BGP](https://github.com/D4-project/bgp-monitor/wiki/What-is-BGP-%3F)
-* [Installation](https://github.com/D4-project/bgp-monitor/wiki/Installation)
-* [How to use](https://github.com/D4-project/bgp-monitor/wiki/How-to-use-%3F)
-* [Testing](https://github.com/D4-project/bgp-monitor/wiki/Testing)
-* [Contributing](https://github.com/D4-project/bgp-monitor/wiki/Contributing)
