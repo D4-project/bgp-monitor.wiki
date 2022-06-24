@@ -1,1 +1,0 @@
-UML of different classes + class docs + Scheme
